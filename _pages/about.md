@@ -30,7 +30,7 @@ News
 
 - 🎉 **2026.12:** GArena was accepted by USENIX FAST 2027.
 - 🎉 **2026.09:** GPipeANN was accepted by ACM SIGOPS ATC 2026.
-- 📄 **2026.07:** Our PIMANN work appeared in ACM Transactions on Storage.
+- 📄 **2026.07:** Our PIMANN work appeared in ACM TOS.
 - 💼 **2025.10:** Started an internship at WeChat Search.
 - 🏅 **2025.07:** PIMANN received the Best Storage-Related Paper Award at USENIX ATC 2025.
 
@@ -79,7 +79,7 @@ Enrui Zhao, Minhui Xie, Yunfeng Zhao, **Puqing Wu**, Yaxin Ma, Hongqi Shan, Yu K
 
 <p class="pub-venue">The 1st Workshop on Frontier Recommender Systems (FRecSys ’26), co-located with ACM SIGOPS ATC 2026</p>
 
-<p class="pub-links"><a href="https://atcworkshop-rec.github.io/#program">Workshop Program</a></p>
+<p class="pub-links"><a href="https://doi.org/10.1145/3860904.3860911">Paper</a> &nbsp;|&nbsp; <a href="https://atcworkshop-rec.github.io/#program">Workshop Program</a></p>
 
 </div>
 </div>
