@@ -69,7 +69,7 @@ author_profile: true
 Enrui Zhao, Minhui Xie, Yunfeng Zhao, **Puqing Wu**, Yaxin Ma, Hongqi Shan, Yu Kong, Liang Zeng, Jiaqiang Liu, Xiao Liang, Yunpeng Chai
 
 <p class="pub-venue">The 1st Workshop on Frontier Recommender Systems (FRecSys ’26)，与 ACM SIGOPS ATC 2026 同期举办</p>
-<p class="pub-links"><a href="https://doi.org/10.1145/3860904.3860911">论文</a> &nbsp;|&nbsp; <a href="https://atcworkshop-rec.github.io/#program">Workshop 议程</a></p>
+<p class="pub-links"><a href="https://doi.org/10.1145/3860904.3860911">论文</a></p>
 
 </div>
 </div>
