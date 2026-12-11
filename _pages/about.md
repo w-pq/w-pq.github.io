@@ -64,7 +64,7 @@ Publications
 
 <p class="pub-venue">ACM SIGOPS Annual Technical Conference (ATC), 2026</p>
 
-<p class="pub-links"><a href="https://doi.org/10.1145/3828523.3857011">Paper</a> &nbsp;|&nbsp; <a href="https://github.com/ruc-system/quiver-ae">Code</a></p>
+<p class="pub-links"><a href="https://doi.org/10.1145/3828523.3857011">Paper</a> &nbsp;|&nbsp; <a href="https://github.com/ruc-system/quiver-ae">Code</a> &nbsp;|&nbsp; <a href="{{ '/assets/slides/atc26_slides-wu_puqing.pdf' | relative_url }}">Slides</a></p>
 
 </div>
 </div>

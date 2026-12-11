@@ -55,7 +55,7 @@ author_profile: true
 **Puqing Wu**, Minhui Xie, Yiheng Tong, Jie Yin, Sen Yang, Yunpeng Chai
 
 <p class="pub-venue">ACM SIGOPS Annual Technical Conference (ATC), 2026</p>
-<p class="pub-links"><a href="https://doi.org/10.1145/3828523.3857011">论文</a> &nbsp;|&nbsp; <a href="https://github.com/ruc-system/quiver-ae">代码</a></p>
+<p class="pub-links"><a href="https://doi.org/10.1145/3828523.3857011">论文</a> &nbsp;|&nbsp; <a href="https://github.com/ruc-system/quiver-ae">代码</a> &nbsp;|&nbsp; <a href="{{ '/assets/slides/atc26_slides-wu_puqing.pdf' | relative_url }}">演示文稿</a></p>
 
 </div>
 </div>
