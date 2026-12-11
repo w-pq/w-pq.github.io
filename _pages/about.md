@@ -28,8 +28,8 @@ News
 
 <div class="news-container" markdown="1">
 
-- 🎉 **2026.12:** Our GArena paper was accepted at USENIX FAST 2027.
-- 🎉 **2026.09:** Our GPipeANN paper was accepted at ACM SIGOPS ATC 2026.
+- 🎉 **2026.12:** GArena was accepted by USENIX FAST 2027.
+- 🎉 **2026.09:** GPipeANN was accepted by ACM SIGOPS ATC 2026.
 - 📄 **2026.07:** Our PIMANN work appeared in ACM Transactions on Storage.
 - 💼 **2025.10:** Started an internship at WeChat Search.
 - 🏅 **2025.07:** PIMANN received the Best Storage-Related Paper Award at USENIX ATC 2025.
@@ -47,7 +47,9 @@ Publications
 
 **Puqing Wu**, Minhui Xie, Hao Guo, Jie Yin, Sen Yang, Youyou Lu, Yunpeng Chai
 
-<p class="pub-venue">USENIX Conference on File and Storage Technologies (FAST), 2027. Acceptance rate: 16.9% (57/338).</p>
+<p class="pub-venue">USENIX Conference on File and Storage Technologies (FAST), 2027</p>
+
+<p class="pub-links">Paper (forthcoming)</p>
 
 </div>
 </div>

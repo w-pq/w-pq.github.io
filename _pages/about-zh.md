@@ -22,8 +22,8 @@ author_profile: true
 
 <div class="news-container" markdown="1">
 
-- 🎉 **2026.12：** GArena 论文已被 USENIX FAST 2027 录用。
-- 🎉 **2026.09：** GPipeANN 论文已被 ACM SIGOPS ATC 2026 录用。
+- 🎉 **2026.12：** GArena 被 USENIX FAST 2027 录用。
+- 🎉 **2026.09：** GPipeANN 被 ACM SIGOPS ATC 2026 录用。
 - 📄 **2026.07：** PIMANN 相关工作发表于 ACM Transactions on Storage。
 - 💼 **2025.10：** 开始在微信搜一搜实习。
 - 🏅 **2025.07：** PIMANN 获 USENIX ATC 2025 最佳存储相关论文奖。
@@ -40,7 +40,8 @@ author_profile: true
 
 **Puqing Wu**, Minhui Xie, Hao Guo, Jie Yin, Sen Yang, Youyou Lu, Yunpeng Chai
 
-<p class="pub-venue">USENIX Conference on File and Storage Technologies (FAST), 2027。录用率 16.9%（57/338）。</p>
+<p class="pub-venue">USENIX Conference on File and Storage Technologies (FAST), 2027</p>
+<p class="pub-links">论文（待发布）</p>
 
 </div>
 </div>
