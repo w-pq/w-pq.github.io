@@ -28,7 +28,8 @@ News
 
 <div class="news-container" markdown="1">
 
-- 🎉 **2026.09:** GPipeANN was accepted by ACM SIGOPS ATC 2026.
+- 🎉 **2026.12:** Our GArena paper was accepted at USENIX FAST 2027.
+- 🎉 **2026.09:** Our GPipeANN paper was accepted at ACM SIGOPS ATC 2026.
 - 📄 **2026.07:** Our PIMANN work appeared in ACM Transactions on Storage.
 - 💼 **2025.10:** Started an internship at WeChat Search.
 - 🏅 **2025.07:** PIMANN received the Best Storage-Related Paper Award at USENIX ATC 2025.
@@ -39,16 +40,29 @@ Publications
 ---
 
 <div class="paper-box">
+<div class="paper-box-image"><span class="badge">FAST 2027</span></div>
+<div class="paper-box-text" markdown="1">
+
+<p class="pub-title">Constructing Parameter-Optimal Graph ANNS Index with GArena</p>
+
+**Puqing Wu**, Minhui Xie, Hao Guo, Jie Yin, Sen Yang, Youyou Lu, Yunpeng Chai
+
+<p class="pub-venue">USENIX Conference on File and Storage Technologies (FAST), 2027. Acceptance rate: 16.9% (57/338).</p>
+
+</div>
+</div>
+
+<div class="paper-box">
 <div class="paper-box-image"><span class="badge">ATC 2026</span></div>
 <div class="paper-box-text" markdown="1">
 
-<p class="pub-title">GPipeANN: Taming Throughput--Latency Tradeoff in GPU--SSD ANNS</p>
+<p class="pub-title">GPipeANN: Taming Throughput-Latency Tradeoff in GPU-SSD ANNS</p>
 
 **Puqing Wu**, Minhui Xie, Yiheng Tong, Jie Yin, Sen Yang, Yunpeng Chai
 
 <p class="pub-venue">ACM SIGOPS Annual Technical Conference (ATC), 2026</p>
 
-<p class="pub-links">Paper (forthcoming) &nbsp;|&nbsp; <a href="https://github.com/ruc-system/quiver-ae">Code</a></p>
+<p class="pub-links"><a href="https://doi.org/10.1145/3828523.3857011">Paper</a> &nbsp;|&nbsp; <a href="https://github.com/ruc-system/quiver-ae">Code</a></p>
 
 </div>
 </div>
