@@ -24,7 +24,7 @@ author_profile: true
 
 - 🎉 **2026.12：** GArena 被 USENIX FAST 2027 录用。
 - 🎉 **2026.09：** GPipeANN 被 ACM SIGOPS ATC 2026 录用。
-- 📄 **2026.07：** PIMANN 相关工作发表于 ACM TOS。
+- 📄 **2026.07：** PIMANN 发表于 ACM TOS 2026。
 - 💼 **2025.10：** 开始在微信搜一搜实习。
 - 🏅 **2025.07：** PIMANN 获 USENIX ATC 2025 最佳存储相关论文奖。
 

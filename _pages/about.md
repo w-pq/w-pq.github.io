@@ -30,7 +30,7 @@ News
 
 - 🎉 **2026.12:** GArena was accepted by USENIX FAST 2027.
 - 🎉 **2026.09:** GPipeANN was accepted by ACM SIGOPS ATC 2026.
-- 📄 **2026.07:** Our PIMANN work appeared in ACM TOS.
+- 📄 **2026.07:** PIMANN was published in ACM TOS 2026.
 - 💼 **2025.10:** Started an internship at WeChat Search.
 - 🏅 **2025.07:** PIMANN received the Best Storage-Related Paper Award at USENIX ATC 2025.
 
