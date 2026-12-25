@@ -29,7 +29,7 @@ layout: default
           {% if page.translated_home %}
           <p class="page__meta" aria-label="Language / 语言">
             <a href="{{ base_path }}/" lang="en" hreflang="en"{% if page.lang == 'en' %} aria-current="page"{% endif %}>English</a>
-            &nbsp;·&nbsp;
+            &emsp;
             <a href="{{ base_path }}/zh/" lang="zh-CN" hreflang="zh-CN"{% if page.lang == 'zh-CN' %} aria-current="page"{% endif %}>中文</a>
           </p>
           {% endif %}
